@@ -1,0 +1,18 @@
+{
+    "name": "Unblocked",
+    "description": "Unblocked Jira Ingegration",
+    "key": "com.nextchaptersoftware.jira",
+    "baseUrl": "https://davidkwlam.ngrok.app",
+    "vendor": {
+        "name": "David Lam",
+        "url": "http://example.com"
+    },
+    "authentication": {
+        "type": "jwt"
+    },
+    "lifecycle": {
+        "installed": "/api/hooks/jira"
+    },
+    "apiVersion": 1,
+    "modules": {}
+}
